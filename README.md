@@ -25,28 +25,31 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/arun-murali0/ts-rust">ts-rust</a></h3>
-      <p>A TypeScript type checker written in Rust on top of Oxc.</p>
+      <h3><a href="https://github.com/tsoxide/tsox">tsox</a></h3>
+      <p>A TypeScript type checker written in Rust, built on Oxc. About 60% file-level agreement with <code>tsc</code> on TypeScript's own test suite.</p>
+      <p><b>Planned:</b> lowering to native code and execution, in the same engine.</p>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Oxc-000000?style=flat-square"/>
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white"/>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VeyraRuntime/veyra">veyre</a></h3>
-      <p>A native TypeScript runtime that compiles TypeScript to native executables.</p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/arun-murali0/relaycore">relaycore</a></h3>
       <p>A multi-tenant event and webhook delivery service with rate limiting, signed payloads and retries.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/arun-murali0/runtimex">runtimex</a></h3>
-      <p>A script execution engine that runs TypeScript and JavaScript in isolated Docker containers with live logs and metrics.</p>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>visurx</h3>
-      <p>A platform that runs your code in a sandbox and collects static and dynamic execution data from the codebase. That data feeds AI-assisted code review, a knowledge graph, and a function-level execution timeline of the whole repo, alongside code, API and database views. Private repository, in development.</p>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/arun-murali0/runtimex">runtimex</a></h3>
+      <p>A script execution engine that runs TypeScript and JavaScript in isolated Docker containers with live logs and metrics.</p>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>visurx <sub><i>(private, in development)</i></sub></h3>
+      <p>An AI-assisted code reviewer. It runs code in a sandbox and feeds execution data into review, a knowledge graph, and a timeline of the repo.</p>
     </td>
   </tr>
 </table>
